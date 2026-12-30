@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const EXCUSE =
-  "Look, I only hid in the hallway bowl until the latch clicked, and I honestly assumed your landlord liked you.";
+  "I swear I threw the deadbolt by accident after I caught you pricing smart locks last night, though I did want to watch Bluetooth try.";
 
 const outputDir = (process.env.MAKEFUN_OUTPUT_DIR || "/output").replace(/\/+$/, "");
 mkdirSync(outputDir, { recursive: true });
